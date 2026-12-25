@@ -1,0 +1,5 @@
+[
+  {"title": "login", "passed": true, "duration": 150},
+  {"title": "logout", "passed": false, "duration": 120},
+  {"title": "search", "passed": false, "duration": 80}
+]
