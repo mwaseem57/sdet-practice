@@ -23,7 +23,6 @@ class Report:
                 titles.append(test["title"])
         return titles
 
-
 if __name__ == "__main__":
     report = Report([
     {"title":"login", "passed":True},
